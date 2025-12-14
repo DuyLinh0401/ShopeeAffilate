@@ -1,0 +1,19 @@
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.mode-toggle-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mode-toggle-btn {
+    bottom: 10px !important;
+    right: 10px !important;
+    padding: 10px 20px !important;
+    font-size: 12px !important;
+  }
+}
